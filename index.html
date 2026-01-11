@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aryan Johari | Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f6f8;
+      color: #333;
+    }
+
+    /* ===== Animations ===== */
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    header {
+      background-color: #1e293b;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+      animation: slideDown 1s ease-out;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+
+    header p {
+      margin: 8px 0 0;
+      font-size: 18px;
+    }
+
+    section {
+      padding: 30px 20px;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      margin-top: 20px;
+      border-radius: 8px;
+      animation: fadeIn 1s ease forwards;
+    }
+
+    h2 {
+      color: #1e293b;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 8px;
+    }
+
+    ul {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+
+    .project {
+      margin-bottom: 15px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .project:hover {
+      transform: scale(1.03);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+      background-color: #1e293b;
+      color: white;
+      animation: fadeIn 1.2s ease;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Aryan Johari</h1>
+  <p>B.Tech CSE (2nd Year) | C++ Learner</p>
+  <p>LNCT Bhopal – Indore Campus</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>
+    I am a B.Tech Computer Science Engineering student currently in my 2nd year at LNCT Bhopal, Indore Campus. 
+    I am a beginner in C++ programming and passionate about learning software development concepts and improving my problem-solving skills.
+  </p>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <ul>
+    <li>C++ Programming (Beginner)</li>
+    <li>Object-Oriented Programming Basics</li>
+    <li>Loops, Arrays, Functions</li>
+    <li>Basic Computer Knowledge</li>
+    <li>MS Word, PowerPoint</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="project">
+    <strong>Student Result Management System (C++)</strong>
+    <p>
+      A console-based C++ program that calculates total marks, percentage, and grade using arrays and conditional statements.
+    </p>
+  </div>
+
+  <div class="project">
+    <strong>Simple Calculator (C++)</strong>
+    <p>
+      Developed a basic calculator using C++ functions to perform arithmetic operations.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <p>
+    <strong>Bachelor of Technology (Computer Science Engineering)</strong><br>
+    LNCT Bhopal – Indore Campus<br>
+    2nd Year (Currently Pursuing)
+  </p>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>Email: yourname@email.com</p>
+  <p>Location: Indore, Madhya Pradesh</p>
+</section>
+
+<footer>
+  <p>© 2026 Aryan Johari | College Portfolio</p>
+</footer>
+
+</body>
+</html>
